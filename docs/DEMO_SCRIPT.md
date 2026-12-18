@@ -8,7 +8,7 @@
 
 | Time | Show on screen | Say |
 | --- | --- | --- |
-| 0:00–0:45 | Problem Statement PDF | "I'm Sushma from ANITS ECE. GridPulse 360 helps a power distribution company handle outage complaints. When a feeder trips, hundreds of consumers call separately, critical consumers wait in the same queue, and nobody tracks restoration time." |
+| 0:00–0:45 | Problem Statement PDF | "I'm J.D.V. Dhanush from ANITS ECE. GridPulse 360 helps a power distribution company handle outage complaints. When a feeder trips, hundreds of consumers call separately, critical consumers wait in the same queue, and nobody tracks restoration time." |
 | 0:45–1:45 | Setup → Schema Builder; Feeder and Service Connection records | Five objects. Every consumer belongs to a feeder, so the system knows who is affected by each fault. |
 | 1:45–3:15 | Login as Ravi Agent → Control Room → Register Outage Complaint for consumer `1121300000` | Show complaint number, Medium priority, SLA time. Open the record: feeder, section officer and a new outage incident filled automatically. Show the acknowledgement email. |
 | 3:15–4:00 | Log a second complaint on the same feeder, then a *Line Snapped / Sparking* one | Second joins the same incident (count 2). Safety complaint becomes Critical with a 1-hour SLA. |
