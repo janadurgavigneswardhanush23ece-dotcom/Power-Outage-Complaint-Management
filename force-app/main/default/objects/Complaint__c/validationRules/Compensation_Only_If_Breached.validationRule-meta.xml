@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Compensation_Only_If_Breached</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(NOT(ISPICKVAL(Compensation_Status__c, "Not Requested")), NOT(SLA_Breached__c))</errorConditionFormula>
+    <errorDisplayField>Compensation_Status__c</errorDisplayField>
+    <errorMessage>Compensation can be requested only for complaints that breached their SLA.</errorMessage>
+</ValidationRule>

@@ -1,0 +1,21 @@
+<template>
+    <lightning-card title="Live Outage Board" icon-name="standard:incident">
+        <lightning-button slot="actions" label="Refresh" icon-name="utility:refresh" onclick={handleRefresh}></lightning-button>
+        <div class="slds-p-horizontal_medium">
+            <div class="slds-grid slds-gutters slds-m-bottom_small">
+                <div class="slds-col"><p class="slds-text-title">Open outages</p><p class="slds-text-heading_medium">{openCount}</p></div>
+                <div class="slds-col"><p class="slds-text-title">Major outages</p><p class="slds-text-heading_medium">{majorCount}</p></div>
+                <div class="slds-col"><p class="slds-text-title">Complaints linked</p><p class="slds-text-heading_medium">{totalComplaints}</p></div>
+            </div>
+            <template lwc:if={hasRows}>
+                <lightning-datatable key-field="Id" data={rows} columns={columns} hide-checkbox-column></lightning-datatable>
+            </template>
+            <template lwc:else>
+                <p class="slds-p-vertical_small">No open outages right now.</p>
+            </template>
+            <template lwc:if={error}>
+                <p class="slds-text-color_error">Could not load incidents. Check your access to Outage Incidents.</p>
+            </template>
+        </div>
+    </lightning-card>
+</template>

@@ -1,0 +1,14 @@
+{
+  "name": "gridpulse-360",
+  "private": true,
+  "version": "1.0.0",
+  "description": "GridPulse 360 - Salesforce power outage complaint management",
+  "scripts": {
+    "test:unit": "sfdx-lwc-jest",
+    "test:unit:coverage": "sfdx-lwc-jest --coverage",
+    "prettier": "prettier --write \"force-app/**/*.{cls,trigger,js,html,xml}\""
+  },
+  "devDependencies": {
+    "@salesforce/sfdx-lwc-jest": "^7.0.1"
+  }
+}

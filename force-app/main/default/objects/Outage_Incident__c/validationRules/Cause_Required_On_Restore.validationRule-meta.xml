@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Cause_Required_On_Restore</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(OR(ISPICKVAL(Status__c, "Restored"), ISPICKVAL(Status__c, "Closed")), ISBLANK(TEXT(Cause__c)))</errorConditionFormula>
+    <errorDisplayField>Cause__c</errorDisplayField>
+    <errorMessage>Select the outage cause before marking the incident Restored.</errorMessage>
+</ValidationRule>

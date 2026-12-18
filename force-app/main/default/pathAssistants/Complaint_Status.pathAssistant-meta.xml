@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PathAssistant xmlns="http://soap.sforce.com/2006/04/metadata">
+    <active>true</active>
+    <entityName>Complaint__c</entityName>
+    <fieldName>Status__c</fieldName>
+    <masterLabel>Complaint Status</masterLabel>
+    <pathAssistantSteps>
+        <fieldNames>Complaint_Type__c</fieldNames>
+        <fieldNames>Priority__c</fieldNames>
+        <fieldNames>SLA_Due__c</fieldNames>
+        <info>&lt;p&gt;Priority and SLA are set automatically. Confirm the complaint type with the consumer.&lt;/p&gt;</info>
+        <picklistValueName>New</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <fieldNames>Outage_Incident__c</fieldNames>
+        <fieldNames>Feeder__c</fieldNames>
+        <info>&lt;p&gt;This complaint is part of an outage incident. It will resolve automatically when the incident is restored.&lt;/p&gt;</info>
+        <picklistValueName>Linked to Outage</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <fieldNames>Section_Officer__c</fieldNames>
+        <fieldNames>Description__c</fieldNames>
+        <info>&lt;p&gt;Use for complaints handled individually (not part of a feeder outage).&lt;/p&gt;</info>
+        <picklistValueName>In Progress</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <fieldNames>Resolved_On__c</fieldNames>
+        <fieldNames>SLA_Breached__c</fieldNames>
+        <info>&lt;p&gt;The consumer has been emailed. If the SLA was breached, enter a compensation amount and submit for approval.&lt;/p&gt;</info>
+        <picklistValueName>Resolved</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <fieldNames>Compensation_Status__c</fieldNames>
+        <info>&lt;p&gt;Closed after confirmation or compensation decision.&lt;/p&gt;</info>
+        <picklistValueName>Closed</picklistValueName>
+    </pathAssistantSteps>
+    <recordTypeName>__MASTER__</recordTypeName>
+</PathAssistant>

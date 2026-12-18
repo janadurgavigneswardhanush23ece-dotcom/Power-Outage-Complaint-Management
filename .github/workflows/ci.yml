@@ -1,0 +1,45 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  lwc-unit-tests:
+    name: LWC unit tests (Jest)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - run: npm run test:unit:coverage
+
+  validate-deployment:
+    name: Validate deployment against org
+    runs-on: ubuntu-latest
+    needs: lwc-unit-tests
+    # Add a repository secret SFDX_AUTH_URL (from: sf org display --verbose --target-org gridpulse)
+    if: ${{ github.event_name == 'push' }}
+    env:
+      SFDX_AUTH_URL: ${{ secrets.SFDX_AUTH_URL }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Skip when no org secret is configured
+        if: ${{ env.SFDX_AUTH_URL == '' }}
+        run: echo "SFDX_AUTH_URL not set - skipping org validation."
+      - name: Install Salesforce CLI
+        if: ${{ env.SFDX_AUTH_URL != '' }}
+        run: npm install --global @salesforce/cli
+      - name: Authenticate
+        if: ${{ env.SFDX_AUTH_URL != '' }}
+        run: |
+          echo "$SFDX_AUTH_URL" > auth.txt
+          sf org login sfdx-url --sfdx-url-file auth.txt --alias ci-org
+          rm auth.txt
+      - name: Validate code stage and run Apex tests
+        if: ${{ env.SFDX_AUTH_URL != '' }}
+        run: sf project deploy validate --manifest manifest/2-code.xml --test-level RunLocalTests --target-org ci-org --wait 30

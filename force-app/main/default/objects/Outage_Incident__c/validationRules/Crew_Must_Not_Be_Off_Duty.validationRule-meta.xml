@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Crew_Must_Not_Be_Off_Duty</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(OR(ISNEW(), ISCHANGED(Assigned_Crew__c)), NOT(ISBLANK(Assigned_Crew__c)), ISPICKVAL(Assigned_Crew__r.Availability__c, "Off Duty"))</errorConditionFormula>
+    <errorDisplayField>Assigned_Crew__c</errorDisplayField>
+    <errorMessage>This crew is off duty. Assign an available crew.</errorMessage>
+</ValidationRule>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Complaint_Type__c</fullName>
+    <label>Complaint Type</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>No Supply</fullName>
+                <default>false</default>
+                <label>No Supply</label>
+            </value>
+            <value>
+                <fullName>Low Voltage</fullName>
+                <default>false</default>
+                <label>Low Voltage</label>
+            </value>
+            <value>
+                <fullName>Voltage Fluctuation</fullName>
+                <default>false</default>
+                <label>Voltage Fluctuation</label>
+            </value>
+            <value>
+                <fullName>Line Snapped / Sparking</fullName>
+                <default>false</default>
+                <label>Line Snapped / Sparking</label>
+            </value>
+            <value>
+                <fullName>Transformer Issue</fullName>
+                <default>false</default>
+                <label>Transformer Issue</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

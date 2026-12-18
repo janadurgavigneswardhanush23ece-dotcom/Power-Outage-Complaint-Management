@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Open_Outages</fullName>
+    <columns>NAME</columns>
+    <columns>Feeder__c</columns>
+    <columns>Status__c</columns>
+    <columns>Severity__c</columns>
+    <columns>Complaint_Count__c</columns>
+    <columns>Assigned_Crew__c</columns>
+    <columns>ETR__c</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>Status__c</field>
+        <operation>notEqual</operation>
+        <value>Restored,Closed</value>
+    </filters>
+    <label>Open Outages</label>
+</ListView>

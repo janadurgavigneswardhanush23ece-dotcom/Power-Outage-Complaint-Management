@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Package xmlns="http://soap.sforce.com/2006/04/metadata">
+    <types>
+        <members>GridPulse_Dashboards/</members>
+        <members>GridPulse_Dashboards/Outage_Control_Room</members>
+        <name>Dashboard</name>
+    </types>
+    <types>
+        <members>Service_Connection__c</members>
+        <name>MatchingRules</name>
+    </types>
+    <types>
+        <members>GridPulse_Reports/</members>
+        <members>GridPulse_Reports/Average_Restoration_Time_by_Cause</members>
+        <members>GridPulse_Reports/Complaints_by_Channel</members>
+        <members>GridPulse_Reports/Open_Complaints_by_Feeder_and_Priority</members>
+        <members>GridPulse_Reports/Outages_by_Feeder</members>
+        <members>GridPulse_Reports/SLA_Breach_Rate_by_Section_Officer</members>
+        <name>Report</name>
+    </types>
+    <types>
+        <members>Assistant_Engineer</members>
+        <members>Call_Centre_Agent</members>
+        <members>Crew_Supervisor</members>
+        <members>Divisional_Engineer</members>
+        <members>Superintending_Engineer</members>
+        <name>Role</name>
+    </types>
+    <version>62.0</version>
+</Package>

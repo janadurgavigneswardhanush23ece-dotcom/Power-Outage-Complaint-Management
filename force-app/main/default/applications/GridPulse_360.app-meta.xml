@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomApplication xmlns="http://soap.sforce.com/2006/04/metadata">
+    <brand>
+        <headerColor>#0B2545</headerColor>
+        <shouldOverrideOrgTheme>true</shouldOverrideOrgTheme>
+    </brand>
+    <description>Power outage complaint management for Solara Energy Utilities</description>
+    <formFactors>Small</formFactors>
+    <formFactors>Large</formFactors>
+    <isNavAutoTempTabsDisabled>false</isNavAutoTempTabsDisabled>
+    <isNavPersonalizationDisabled>false</isNavPersonalizationDisabled>
+    <isNavTabPersistenceDisabled>false</isNavTabPersistenceDisabled>
+    <label>GridPulse 360</label>
+    <navType>Standard</navType>
+    <tabs>standard-home</tabs>
+    <tabs>Control_Room</tabs>
+    <tabs>Complaint__c</tabs>
+    <tabs>Outage_Incident__c</tabs>
+    <tabs>Service_Connection__c</tabs>
+    <tabs>Feeder__c</tabs>
+    <tabs>Field_Crew__c</tabs>
+    <tabs>standard-report</tabs>
+    <tabs>standard-Dashboard</tabs>
+    <uiType>Lightning</uiType>
+</CustomApplication>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Hours allowed to resolve a complaint, by priority. Change records to match regulator limits.</description>
+    <label>SLA Policy</label>
+    <pluralLabel>SLA Policies</pluralLabel>
+    <visibility>Public</visibility>
+</CustomObject>

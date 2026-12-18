@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PathAssistant xmlns="http://soap.sforce.com/2006/04/metadata">
+    <active>true</active>
+    <entityName>Outage_Incident__c</entityName>
+    <fieldName>Status__c</fieldName>
+    <masterLabel>Outage Incident Status</masterLabel>
+    <pathAssistantSteps>
+        <fieldNames>Feeder__c</fieldNames>
+        <fieldNames>Outage_Start__c</fieldNames>
+        <fieldNames>Complaint_Count__c</fieldNames>
+        <info>&lt;p&gt;Assign an available field crew and set an estimated restoration time (ETR).&lt;/p&gt;</info>
+        <picklistValueName>Reported</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <fieldNames>Assigned_Crew__c</fieldNames>
+        <fieldNames>ETR__c</fieldNames>
+        <info>&lt;p&gt;Crew is on the way. Keep the ETR updated so agents can inform callers.&lt;/p&gt;</info>
+        <picklistValueName>Crew Assigned</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <fieldNames>Cause__c</fieldNames>
+        <fieldNames>ETR__c</fieldNames>
+        <info>&lt;p&gt;Record the cause as soon as it is known.&lt;/p&gt;</info>
+        <picklistValueName>Under Repair</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <fieldNames>Cause__c</fieldNames>
+        <fieldNames>Restored_Time__c</fieldNames>
+        <info>&lt;p&gt;All linked complaints are resolved and consumers are emailed automatically.&lt;/p&gt;</info>
+        <picklistValueName>Restored</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <fieldNames>Duration_Hours__c</fieldNames>
+        <info>&lt;p&gt;Close after the restoration report is reviewed.&lt;/p&gt;</info>
+        <picklistValueName>Closed</picklistValueName>
+    </pathAssistantSteps>
+    <recordTypeName>__MASTER__</recordTypeName>
+</PathAssistant>

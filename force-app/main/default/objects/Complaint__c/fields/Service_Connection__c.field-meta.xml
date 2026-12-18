@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Service_Connection__c</fullName>
+    <label>Service Connection</label>
+    <deleteConstraint>Restrict</deleteConstraint>
+    <referenceTo>Service_Connection__c</referenceTo>
+    <relationshipLabel>Complaints</relationshipLabel>
+    <relationshipName>Complaints</relationshipName>
+    <required>true</required>
+    <trackHistory>false</trackHistory>
+    <type>Lookup</type>
+</CustomField>
